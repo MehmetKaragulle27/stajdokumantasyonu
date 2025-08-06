@@ -1,0 +1,13 @@
+train: ../dataset/train/images
+val: ../dataset/valid/images
+test: ../dataset/test/images
+
+nc: 4
+names: ['kulaklik', 'kulaklik kabi', 'pen', 'telefon']
+
+roboflow:
+  workspace: project1-ybrit
+  project: esyalar_genisletilmis
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/project1-ybrit/esyalar_genisletilmis/dataset/2
